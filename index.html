@@ -7,21 +7,10 @@
     <title>Shanti Mathias</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preload" href="assets/fonts/cooper-hewitt-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="/components/site-nav.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <a class="site-title" href="/">Shanti Mathias</a>
-        <nav aria-label="Main">
-            <ul>
-                <li><a href="#about">about</a></li>
-                <li><a href="#work">work</a></li>
-                <li><a href="#contact">contact me</a></li>
-                <li><a href="#other">other stuff</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <hr class="nav-break">
+    <site-nav></site-nav>
 
     <main>
         <div class="intro">
@@ -30,8 +19,8 @@
                 Kia ora! I’m Shanti - a freelance journalist based in Ōtautahi |
                 Christchurch, New Zealand. I love writing about the natural
                 world, technology and politics. My work has appeared in the
-                The Guardian, New Zealand Geographic, The Spinoff, and other
-                publications. I’ve also edited the Policy.nz site.
+                <i>The Guardian</i>, <i>New Zealand Geographic</i>, <i>The Spinoff</i>, and other
+                publications. I’ve also edited the <a href="https://policy.nz" target="_blank">Policy.nz</a> site.
             </p>
         </div>
     </main>
